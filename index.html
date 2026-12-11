@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#100207">
+  <meta name="description" content="SLOT GAME666 เว็บปั่นสลอตที่รักแม่ที่สุด">
+  <title>SLOT GAME666 — อิอิ</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+
+  <div class="app-container">
+
+    <!-- NAVIGATION -->
+    <header class="navbar">
+
+      <button class="logo-box" onclick="goHome()" aria-label="SLOT GAME666">
+        <span class="logo-crown">♛</span>
+        <span class="logo-slot">SLOT</span>
+        <span class="logo-bottom">GAME666</span>
+      </button>
+
+      <nav class="nav-menu" aria-label="เมนูหลัก">
+
+        <button class="nav-item active" onclick="setActiveNav(this); goHome();">
+          <i class="fa-solid fa-house"></i>
+          <span>หน้าแรก</span>
+        </button>
+
+        <button class="nav-item" onclick="setActiveNav(this); triggerPrank('โปรโมชั่นลับเฉพาะคุณ!');">
+          <i class="fa-solid fa-gift"></i>
+          <span>โปรโมชั่น</span>
+        </button>
+
+        <button class="nav-item" onclick="setActiveNav(this); triggerPrank('กิจกรรมแจกทองคำแท่ง!');">
+          <i class="fa-regular fa-star"></i>
+          <span>กิจกรรม</span>
+        </button>
+
+        <button class="nav-item" onclick="setActiveNav(this); triggerPrank('ติดต่อแอดมินสาวสวย!');">
+          <i class="fa-solid fa-headset"></i>
+          <span>ติดต่อเรา</span>
+        </button>
+
+      </nav>
+    </header>
+
+
+    <!-- HOME / BAIT PAGE -->
+    <main id="screen-bait" class="screen home-screen">
+
+      <section class="hero">
+
+        <!-- Desktop / Mobile Background -->
+        <picture class="hero-picture">
+          <source
+            media="(max-width: 600px)"
+            srcset="./images/girl.jpeg"
+          >
+          <img
+            class="hero-background"
+            src="./images/girl.jpeg"
+            alt="SLOT GAME666"
+            fetchpriority="high"
+            onerror="this.src='./images/casino-banner.png'"
+          >
+        </picture>
+
+        <div class="hero-overlay"></div>
+
+        <div class="hero-copy">
+
+          <!-- Brand -->
+          <div class="brand-hero">
+            <span class="crown">♛</span>
+            <span class="slot-word">SLOT</span>
+            <span class="game-word">GAME666</span>
+          </div>
+
+
+          <!-- Promotion -->
+          <div class="promo-title">
+
+            <div class="free-spin">
+              <span>FREE<br>SPIN</span>
+              <b>เยอะสุด!</b>
+            </div>
+
+            <h1>โบนัสหลักล้าน</h1>
+
+            <h2>
+              เลิกเป็น<span>อาหวัง</span>
+            </h2>
+
+            <div class="red-ribbon">
+              มารับทรัพย์ปัง ๆ ที่นี่
+              <span>💸</span>
+            </div>
+
+          </div>
+
+
+          <!-- Information -->
+          <div class="info-pills">
+
+            <div class="pill-box">
+              <small>สมาชิกใหม่รับ</small>
+              <strong>60%</strong>
+            </div>
+
+            <div class="pill-box">
+              <small>ระบบฝากถอนออโต้</small>
+              <strong>10 วินาที</strong>
+            </div>
+
+            <div class="pill-box">
+              <small>ถอนขั้นต่ำ</small>
+              <strong>100.-</strong>
+            </div>
+
+          </div>
+
+
+          <!-- Slot Machine -->
+          <div class="slot-panel">
+
+            <div class="slot-panel-label">
+              <span>★ JACKPOT ★</span>
+              <b>LUCKY SPIN</b>
+              <span>★ JACKPOT ★</span>
+            </div>
+
+            <div class="slot-reels" id="home-reels">
+              <span>7</span>
+              <span>7</span>
+              <span>7</span>
+            </div>
+
+            <small>กดปุ่มด้านล่างเพื่อรับโชคของคุณ</small>
+
+          </div>
+
+
+          <!-- Claim Button -->
+          <div class="cta-wrap">
+
+            <span class="chevrons">»</span>
+
+            <button
+              id="btn-claim"
+              class="cta-button"
+              onclick="triggerPrank()"
+            >
+              <span class="coin-stack">🪙</span>
+              <span>กดรับโบนัสเลย!</span>
+              <i class="fa-solid fa-angles-right"></i>
+            </button>
+
+            <span class="chevrons">»</span>
+
+          </div>
+
+
+          <!-- Features -->
+          <div class="feature-grid">
+
+            <button class="feature-card" onclick="triggerPrank()">
+              <i class="fa-solid fa-crown gold"></i>
+              <b>สมัครง่าย</b>
+              <small>ภายใน 1 นาที</small>
+            </button>
+
+            <button class="feature-card" onclick="triggerPrank()">
+              <i class="fa-solid fa-bolt yellow"></i>
+              <b>โบนัสจัดหนัก</b>
+              <small>แตกทุกวัน</small>
+            </button>
+
+            <button class="feature-card" onclick="triggerPrank()">
+              <i class="fa-solid fa-gem cyan"></i>
+              <b>ไม่มีขั้นต่ำ</b>
+              <small class="pink">รับได้ทันที</small>
+            </button>
+
+            <button class="feature-card" onclick="triggerPrank()">
+              <i class="fa-solid fa-shield-halved gold"></i>
+              <b>เว็บปลอดภัย</b>
+              <small class="orange">(ล้อเล่นน่า)</small>
+            </button>
+
+          </div>
+
+          <p class="disclaimer">
+            - เอ็มออนิวรักปูเป้ที่สุดในโลกกกก
+          </p>
+
+        </div>
+      </section>
+    </main>
+
+
+    <!-- PRANK / REVEAL PAGE -->
+    <main id="screen-prank" class="screen hidden">
+
+      <section class="prank-page">
+
+        <!-- Siren -->
+        <div class="siren">
+          <span>✦</span>
+          <i class="fa-solid fa-lightbulb"></i>
+          <span>✦</span>
+        </div>
+
+
+        <!-- Heading -->
+        <div class="prank-heading">
+
+          <h1 class="congrats-title">
+            ยินดีด้วย!
+          </h1>
+
+          <div class="pranked-banner">
+            คุณโดนพรี๊เอ็มออนิวหลอกแล้ว!
+          </div>
+
+        </div>
+
+
+        <!-- Checklist -->
+        <div class="checklist-card">
+
+          <ul>
+
+            <li>
+              <i class="fa-solid fa-check"></i>
+              <span>โปรดลาบ แล้วทราบต่อไป</span>
+            </li>
+
+            <li>
+              <i class="fa-solid fa-check"></i>
+              <span>ถึงจะติ๋ม ก็ทิ่มเป็นนะครับ</span>
+            </li>
+
+            <li>
+              <i class="fa-solid fa-check"></i>
+              <span>เบื่อเกี๊ยว อยากเคี้ยวตีน</span>
+            </li>
+
+          </ul>
+
+        </div>
+
+
+        <!-- Presenter Image -->
+        <div class="prank-girl-wrap">
+
+          <img
+            src="./images/888.png"
+            alt="สาวพรีเซนเตอร์ SLOT GAME666"
+            class="prank-girl"
+            loading="lazy"
+            onerror="this.src='./images/999.png'"
+          >
+
+        </div>
+
+
+        <!-- Quote -->
+        <div class="quote-section">
+
+          <div class="quote-mark">“</div>
+
+          <blockquote>
+            ชีวิตติดลบ<br>
+            <span>แต่ยังเลือกกดเข้ามาอีก</span>”
+          </blockquote>
+
+        </div>
+
+
+        <!-- Mini Slot -->
+        <div class="mini-slot">
+
+          <div class="mini-crown">♛</div>
+
+          <div class="mini-reels">
+            <span>7</span>
+            <span>7</span>
+            <span>7</span>
+          </div>
+
+        </div>
+
+
+        <!-- Actions -->
+        <div class="prank-actions">
+
+          <button
+            class="btn-secondary"
+            onclick="goHome()"
+          >
+            <i class="fa-solid fa-house"></i>
+            กลับหน้าแรก
+          </button>
+
+          <button
+            class="btn-primary-prank"
+            onclick="prankAgain()"
+          >
+            <i class="fa-solid fa-rotate-right"></i>
+            โดนหลอกอีกที
+          </button>
+
+        </div>
+
+
+        <p class="prank-foot">
+          SLOT GAME666 · เอ็มออนิวรักปูเป้ที่สุดในโลกกกก
+        </p>
+
+      </section>
+    </main>
+
+  </div>
+
+
+  <!-- Toast -->
+  <div id="toast" class="toast"></div>
+
+
+  <!-- JavaScript -->
+  <script src="./js/script.js"></script>
+
+</body>
+</html>
