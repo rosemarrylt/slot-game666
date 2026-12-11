@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="th">
 <head>
@@ -63,12 +64,12 @@
 
       <section class="hero">
 
-        <!-- Desktop / Mobile Background -->
         <picture class="hero-picture">
           <source
             media="(max-width: 600px)"
             srcset="./images/girl.jpeg"
           >
+
           <img
             class="hero-background"
             src="./images/girl.jpeg"
@@ -88,7 +89,6 @@
             <span class="slot-word">SLOT</span>
             <span class="game-word">GAME666</span>
           </div>
-
 
           <!-- Promotion -->
           <div class="promo-title">
@@ -111,7 +111,6 @@
 
           </div>
 
-
           <!-- Information -->
           <div class="info-pills">
 
@@ -132,7 +131,6 @@
 
           </div>
 
-
           <!-- Slot Machine -->
           <div class="slot-panel">
 
@@ -152,7 +150,6 @@
 
           </div>
 
-
           <!-- Claim Button -->
           <div class="cta-wrap">
 
@@ -171,7 +168,6 @@
             <span class="chevrons">»</span>
 
           </div>
-
 
           <!-- Features -->
           <div class="feature-grid">
@@ -223,7 +219,6 @@
           <span>✦</span>
         </div>
 
-
         <!-- Heading -->
         <div class="prank-heading">
 
@@ -236,7 +231,6 @@
           </div>
 
         </div>
-
 
         <!-- Checklist -->
         <div class="checklist-card">
@@ -262,7 +256,6 @@
 
         </div>
 
-
         <!-- Presenter Image -->
         <div class="prank-girl-wrap">
 
@@ -276,7 +269,6 @@
 
         </div>
 
-
         <!-- Quote -->
         <div class="quote-section">
 
@@ -288,7 +280,6 @@
           </blockquote>
 
         </div>
-
 
         <!-- Mini Slot -->
         <div class="mini-slot">
@@ -303,28 +294,20 @@
 
         </div>
 
-
         <!-- Actions -->
         <div class="prank-actions">
 
-          <button
-            class="btn-secondary"
-            onclick="goHome()"
-          >
+          <button class="btn-secondary" onclick="goHome()">
             <i class="fa-solid fa-house"></i>
             กลับหน้าแรก
           </button>
 
-          <button
-            class="btn-primary-prank"
-            onclick="prankAgain()"
-          >
+          <button class="btn-primary-prank" onclick="prankAgain()">
             <i class="fa-solid fa-rotate-right"></i>
             โดนหลอกอีกที
           </button>
 
         </div>
-
 
         <p class="prank-foot">
           SLOT GAME666 · เอ็มออนิวรักปูเป้ที่สุดในโลกกกก
@@ -338,6 +321,17 @@
 
   <!-- Toast -->
   <div id="toast" class="toast"></div>
+
+
+  <!-- Home Music: 00:03 - 00:15 -->
+  <audio id="homeMusic" preload="auto">
+    <source src="./audio/youtube1.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- Prank Music: 00:29 - 00:43 -->
+  <audio id="hookMusic" preload="auto">
+    <source src="./audio/youtube.mp3" type="audio/mpeg">
+  </audio>
 
 
   <!-- JavaScript -->
